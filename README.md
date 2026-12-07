@@ -4,7 +4,7 @@ An independent quantitative study by Haibo Tang
 
 In 2010 the National Weather Service raised the hail-size criterion for severe thunderstorm warnings from 0.75 to 1 inch. How much of a trend in reported hail depends on which sizes are counted? I examined 328,653 land-hail reports in NOAA’s Storm Events Database and compared spring hail counts with Gulf of Mexico sea surface temperatures.
 
-[Executed research notebook](Haibo_Tang_US_Hail_Record_1996-2024.ipynb) · [Annual analysis data](results/annual_series.csv) · [All result tables](results/) · [Source files and SHA-256 hashes](sources.csv)
+[One-page research summary (PDF)](Haibo_Tang_NOAA_Hail_Project_Summary.pdf) · [Executed notebook](Haibo_Tang_US_Hail_Record_1996-2024.ipynb) · [Annual analysis data](results/annual_series.csv) · [All result tables](results/)
 
 ## Findings
 
@@ -23,7 +23,7 @@ In an exploratory analysis of 14 springs (2011–2024), the year-adjusted correl
 
 ## Data and reproduction
 
-The notebook starts from 29 annual NOAA Storm Events detail files, the NOAA ERSSTv5 monthly sea surface temperature field, two U.S. Census Bureau geography files, and a Natural Earth coastline. The input manifest records the source URL and SHA-256 digest of each file. The original ERSSTv5 download is updated monthly. Its checksum identifies the snapshot used here.
+The [original data archive (ZIP, 436 MiB)](https://github.com/Heypo-Baixiong/us-hail-reporting-1996-2024/releases/download/data-v1/noaa-hail-inputs.zip) contains 29 annual NOAA Storm Events detail files, the NOAA ERSSTv5 monthly sea surface temperature field, two U.S. Census Bureau geography files, and a Natural Earth coastline. Extract the archive in the repository root to populate `data/`. The [input manifest](sources.csv) records the source URL and SHA-256 digest of each file. NOAA updates the ERSSTv5 download monthly. The archived copy preserves the version used in this study.
 
 The 18 CSV files in [results](results/) include the annual series, hail-size distributions, seasonal comparisons, state densities, and model estimates. The seven [figures](figures/) are also embedded in the notebook.
 
