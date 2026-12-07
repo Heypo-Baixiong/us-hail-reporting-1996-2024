@@ -4,7 +4,7 @@ An independent quantitative study by Haibo Tang
 
 In 2010 the National Weather Service raised the hail-size criterion for severe thunderstorm warnings from 0.75 to 1 inch. How much of a trend in reported hail depends on which sizes are counted? I examined 328,653 land-hail reports in NOAA’s Storm Events Database and compared spring hail counts with Gulf of Mexico sea surface temperatures.
 
-[One-page research summary (PDF)](Haibo_Tang_NOAA_Hail_Project_Summary.pdf) · [Executed notebook](Haibo_Tang_US_Hail_Record_1996-2024.ipynb) · [Annual analysis data](results/annual_series.csv) · [All result tables](results/)
+ [Executed notebook](Haibo_Tang_US_Hail_Record_1996-2024.ipynb) · [Annual analysis data](results/annual_series.csv) · [All result tables](results/)
 
 ## Findings
 
