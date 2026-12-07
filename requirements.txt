@@ -1,0 +1,11 @@
+geopandas
+ipykernel
+jupyterlab
+matplotlib
+netCDF4
+numpy
+pandas
+pyogrio
+scipy
+statsmodels
+xarray
